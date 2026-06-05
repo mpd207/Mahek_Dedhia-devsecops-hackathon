@@ -1,0 +1,42 @@
+[
+ {
+  "RuleID": "aws-key-custom",
+  "Description": "Custom rule for AWS Key",
+  "StartLine": 4,
+  "EndLine": 4,
+  "StartColumn": 2,
+  "EndColumn": 36,
+  "Match": "AWS_KEY = \"AKIAIOSFODNN7EXAMPLE123\"",
+  "Secret": "AKIAIOSFODNN7EXAMPLE123",
+  "File": "app.py",
+  "SymlinkFile": "",
+  "Commit": "edbc0ccb6b818cc67aecca39244ccb7627ce61eb",
+  "Entropy": 3.9690015,
+  "Author": "Mahek",
+  "Email": "mpd20700@gmail.com",
+  "Date": "2026-06-05T06:11:08Z",
+  "Message": "implement database and aws connectivity",
+  "Tags": [],
+  "Fingerprint": "edbc0ccb6b818cc67aecca39244ccb7627ce61eb:app.py:aws-key-custom:4"
+ },
+ {
+  "RuleID": "db-url-custom",
+  "Description": "Custom rule for DB URL",
+  "StartLine": 5,
+  "EndLine": 5,
+  "StartColumn": 2,
+  "EndColumn": 59,
+  "Match": "DB_URL = \"postgresql://admin:SuperSecret99@localhost/prod\"",
+  "Secret": "postgresql://admin:SuperSecret99@localhost/prod",
+  "File": "app.py",
+  "SymlinkFile": "",
+  "Commit": "edbc0ccb6b818cc67aecca39244ccb7627ce61eb",
+  "Entropy": 4.282792,
+  "Author": "Mahek",
+  "Email": "mpd20700@gmail.com",
+  "Date": "2026-06-05T06:11:08Z",
+  "Message": "implement database and aws connectivity",
+  "Tags": [],
+  "Fingerprint": "edbc0ccb6b818cc67aecca39244ccb7627ce61eb:app.py:db-url-custom:5"
+ }
+]
