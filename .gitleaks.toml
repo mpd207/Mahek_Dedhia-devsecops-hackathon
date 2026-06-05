@@ -1,0 +1,16 @@
+# Gitleaks custom configuration
+
+[[rules]]
+id = "aws-key-custom"
+description = "Custom rule for AWS Key"
+regex = '''(?i)AWS_KEY\s*=\s*['"](AKIA[A-Z0-9]+)['"]'''
+
+[[rules]]
+id = "db-url-custom"
+description = "Custom rule for DB URL"
+regex = '''(?i)DB_URL\s*=\s*['"](postgresql://[a-zA-Z0-9_]+:[^@]+@[a-zA-Z0-9_.-]+/[a-zA-Z0-9_-]+)['"]'''
+
+[[rules]]
+id = "db-password-custom"
+description = "Custom rule to flag DB_PASSWORD or SECRET_KEY"
+regex = '''(?i)(db_password|secret_key)\s*=\s*['"]([^'"]+)['"]'''
